@@ -1,6 +1,6 @@
 // =====================================================================
 // Projet VéloCité - 5.2 Comptes selon le principe du moindre privilège (à créer avant d'activer l'authentification)
-// mongosh --quiet --file partie5_comptes.js
+// mongosh --quiet --file partie5.js
 // Mots de passe de démonstration pour notre serveur local de test.
 // =====================================================================
 const admin = db.getSiblingDB("admin");

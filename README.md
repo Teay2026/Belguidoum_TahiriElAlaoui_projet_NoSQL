@@ -21,7 +21,7 @@ Serveur MongoDB 8.0 sur localhost:27017, terminal ouvert dans `scripts/`.
 4. `mongosh --quiet --file nettoyage.js` (2.3, peut être rejoué)
 5. `mongosh --quiet --file partie3.js`
 6. `./partie4.sh` (restaure la base brute dans velocite_brut, lance partie4.js puis supprime velocite_brut)
-7. `partie5.sh` : sauvegarde, comptes (partie5_comptes.js), authentification et replica set (ecrivain.js).
+7. `partie5.sh` : sauvegarde, comptes (partie5.js), authentification et replica set (ecrivain.js).
    Notre serveur tourne dans le conteneur Docker mongo-lab : les commandes docker sont à adapter à une autre installation.
 8. `mongosh --quiet --file partie6.js`, puis la commande mongoexport écrite en tête du script, puis le notebook
 9. `mongosh --quiet --file partie7.js`, puis

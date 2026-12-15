@@ -16,7 +16,7 @@ mongosh --quiet --eval "db.getSiblingDB('velocite').avis.countDocuments()"
 
 # 5.2 Sécurité : création des comptes (partie5.js, section 5.2), puis activation de l'authentification.
 # On relance les mêmes données (volume mongo-data) dans un conteneur temporaire avec --auth.
-mongosh --quiet --file partie5_comptes.js
+mongosh --quiet --file partie5.js
 docker stop mongo-lab
 docker run --rm -d --name mongo-auth -p 127.0.0.1:27017:27017 -v mongo-data:/data/db mongo:8.0 --auth
 #   ... démonstrations avec chaque compte (voir le rapport) :
